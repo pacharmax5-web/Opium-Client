@@ -1,0 +1,6 @@
+To use this tool right click on the multi tool folder on your desktop make sure you have not clicked it before then then after right clicking click run in terminal and it will pop up with      C:\Users\User\Desktop\MULTI TOOL>     type main after the less than symbol exp
+ 
+C:\Users\User\Desktop\MULTI TOOL>main
+
+it should open up
+have fun :)))))))
